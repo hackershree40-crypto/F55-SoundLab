@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F55 SoundLab</string>
+    <string name="notification_channel_name">F55 Equalizer Engine</string>
+    <string name="notification_title">F55 SoundLab Active</string>
+</resources>
